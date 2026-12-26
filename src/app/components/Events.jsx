@@ -228,7 +228,7 @@ export default function Events() {
                Taaron Ki Chhaon Mein
               </p>
               <p className="text-white jacques-francois-regular  text-[14px] md:text-base lg:text-[25px] text-center">
-                FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur, Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
+                FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur,Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
               </p>
 
               <div className="flex flex-col items-center justify-center">
