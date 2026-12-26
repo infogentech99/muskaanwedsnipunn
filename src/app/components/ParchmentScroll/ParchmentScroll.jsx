@@ -451,19 +451,20 @@ function ScrollRollers({ goldPalette, parchmentPalette, dimensions, idPrefix }) 
         </clipPath>
       </defs>
 
-      {rollers.map((roller) => (
-        <g key={roller.key} className={`roller-${roller.key}`}>
+      {rollers.map(({ key, ...rollerProps }) => (
+        <g key={key} className={`roller-${key}`}>
           {[91, 709].map((x) => (
             <GoldenHandle
               key={x}
               x={x}
-              y={roller.centerY}
+              y={rollerProps.centerY}
               side={x === 91 ? 'left' : 'right'}
               idPrefix={idPrefix}
             />
           ))}
           <RollerBarrel
-            {...roller}
+            key={key}
+            {...rollerProps}
             textureId={barrelTextureId}
             shadeId={barrelHorizShadeId}
             trimId={goldTrimId}

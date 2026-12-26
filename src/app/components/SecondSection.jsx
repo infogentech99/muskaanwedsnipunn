@@ -3,10 +3,10 @@ import RSVP from "./RSVP";
 export default function SecondSection() {
   const weddingInfo = [
     {
-      title: "Drop Your Wishes",
+      title: "Weather",
       image: "/assets/blessing.webp",
       description:
-        "Leave your heartfelt wishes and blessings for the couple as they begin their beautiful journey together. ❤️",
+        "Stay prepared for the weather during the wedding celebrations. Check the expected temperature and conditions before travelling.",
     },
     // {
     //   title: "Parking",
@@ -33,7 +33,7 @@ export default function SecondSection() {
     bg-[length:100%_auto]
     lg:bg-[length:100%_auto]"
       >
-        <RSVP />
+        {/* <RSVP /> */}
 
         {/* <p className="text-[12px] md:text-2xl text-[#5A4D33] jacques-francois-regular uppercase tracking-[4px] font-semibold text-center mt-20">
           GUEST INFORMATION
@@ -68,24 +68,24 @@ export default function SecondSection() {
         </section>
 
         <div className="flex flex-col justify-center items-center my-14">
-          <img
+          {/* <img
             src="/assets/shiva_img.webp"
             alt="Wedding Logo"
             className="w-1/3"
-          />
+          /> */}
         </div>
-        <p className="text-[27px] md:text-4xl text-[#5A4D33] jacques-francois-regular tracking-[4px] text-center ">
+        {/* <p className="text-[27px] md:text-4xl text-[#5A4D33] jacques-francois-regular tracking-[4px] text-center ">
           Blessed Beginnings
-        </p>
-        <h2 className="text-[#5A4D33]  jacques-francois-regular text-center md:text-xl text-[12px] lg:text-[20px] leading-tight mt-2 px-2">
-          May the divine blessings of Shiv and Parvati fill our celebration with
-          love, harmony, prosperity and a lifetime of togetherness.
+        </p> */}
+        <h2 className="text-[#5A4D33]  jacques-francois-regular text-center md:text-xl text-[9px] lg:text-[20px] leading-tight mt-2 px-2">
+          Our families are excited that you are able to join us in celebrating
+          what we hope will be one of the happiest days of our lives.
         </h2>
 
-        <h2 className="text-[#5A4D33]  jacques-francois-regular text-center md:text-xl text-[12px] lg:text-[20px] leading-tight mt-12 px-2">
+        {/* <h2 className="text-[#5A4D33]  jacques-francois-regular text-center md:text-xl text-[12px] lg:text-[20px] leading-tight mt-12 px-2">
           Our families are excited that you are able to join us in celebrating
           what we hope will be one of the happiest days of our lives.{" "}
-        </h2>
+        </h2> */}
 
         <div className="flex flex-col justify-center items-center md:mt-22 mt-12">
           <a

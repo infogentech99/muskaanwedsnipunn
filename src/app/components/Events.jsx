@@ -42,13 +42,13 @@ function Reveal({ from = "bottom", className = "", children }) {
 export default function Events() {
   return (
     <>
-      <div className="px-6 mt-32">
-        <p className="text-[12px] md:text-2xl text-[#5A4D33] jacques-francois-regular uppercase tracking-[4px] font-semibold text-center">
+      <div className="px-6 mt-3">
+        {/* <p className="text-[12px] md:text-2xl text-[#5A4D33] jacques-francois-regular uppercase tracking-[4px] font-semibold text-center">
           The Celebrations Unfold
         </p>
         <h2 className="text-[#5A4D33] parisienne-regular text-center md:text-4xl text-[38px] lg:text-[60px] leading-tight mt-2">
           Sacred Ceremonies
-        </h2>
+        </h2> */}
 
 {/* Bhajan Sandhya */}
   <div className="flex flex-col items-center justify-center">
@@ -68,20 +68,20 @@ export default function Events() {
            
             <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 -mt-10">
               <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#5A4D33] parisienne-regular  text-center font-bold">
-                Divine Musical Evening
+                Ring Ceremony
               </p>
               <h2 className="text-[#A97100] jacques-francois-regular  text-[20px] md:text-xl">
-               Bhajan Sandhya
+               9th February 2027
               </h2>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
-               Friday, 15th January 2027 
+               7:00 PM
               </p>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
-               SB CASTLE
+               At Pool Side
               </p>
               <p className="text-[#5e3d22] jacques-francois-regular  text-[14px] md:text-base lg:text-[25px] text-center">
-                123/772, B Part, near SB CARS, <br/>
-                 Fazalganj, Kanpur, Uttar Pradesh
+                FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur, <br/>
+                 Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
               </p>
 
               <div className="flex flex-col items-center justify-center">
@@ -114,21 +114,20 @@ export default function Events() {
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/ring_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 md:mt-0 md:my-6 mb-6 mt-12">
               <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#5A4D33] parisienne-regular  tracking-[2px] text-center font-bold">
-                The Golden Promise
+                Haldi
               </p>
               <h2 className="text-[#A97100] jacques-francois-regular  text-[20px] md:text-xl">
-                Ring Ceremony
+                10th February 2027
               </h2>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
-               Sunday, 31st January 2027 
+               12:00 PM Noon
               </p>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
-                NEELAM ORCHID
+                At Pool Side
               </p>
               <p className="text-[#5e3d22] jacques-francois-regular  text-[14px] md:text-base lg:text-[25px] text-center">
-                Bithoor Road, Opposite Sudhanshu Ashram, Kalyanpur, New Kanpur
-                City, <br />
-                Kanpur, Uttar Pradesh – 209217.
+                FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur, <br />
+               Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
               </p>
 
               <div className="flex flex-col items-center justify-center">
@@ -166,21 +165,20 @@ export default function Events() {
 
             <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 md:mt-0  mt-6">
               <p className="  text-[#5A4D33] parisienne-regular  tracking-[2px] text-center  text-[30px] md:text-5xl lg:text-[50px] font-bold">
-                The Henna Soiree
+                Wedding
               </p>
               <h2 className="text-[#A97100] jacques-francois-regular  text-[20px] md:text-xl">
-                Haldi & Mehendi
+               10th February 2027
               </h2>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
-                Monday, 1st February 2027
+                8:00 PM
               </p>
               <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
-                NEELAM ORCHID
+                At Utsav Hall
               </p>
               <p className="text-[#5e3d22] jacques-francois-regular  text-[14px] md:text-base lg:text-[25px] text-center">
-                Bithoor Road, Opposite Sudhanshu Ashram, Kalyanpur, New Kanpur
-                City, <br />
-                Kanpur, Uttar Pradesh – 209217.
+                FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur, <br />
+                Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
               </p>
 
               <div className="flex flex-col items-center justify-center">
@@ -218,20 +216,19 @@ export default function Events() {
 
             <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 ">
               <p className=" text-[30px] md:text-5xl lg:text-[50px] font-bold text-white parisienne-regular  tracking-[2px] text-center">
-                The Grand Affair
+                Vidai
               </p>
               <h2 className="text-[#FFDD53] jacques-francois-regular text-[20px] md:text-xl">
-                Cocktail Evening
+                11th February2027
               </h2>
               <p className="text-white jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
-                Monday, 1st February 2027
+                4:00 AM
               </p>
               <p className="text-white jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
-                ETERNITY
+               Taaron Ki Chhaon Mein
               </p>
               <p className="text-white jacques-francois-regular  text-[14px] md:text-base lg:text-[25px] text-center">
-                Araji No. 595, 637, New Kanpur, Near Singhpur Roundabout /
-                Mandhana Barrage Road, Uttar Pradesh – 208017.
+                FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur, Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
               </p>
 
               <div className="flex flex-col items-center justify-center">

@@ -46,7 +46,7 @@ export default function MarriageCountdown() {
         Countdown
       </h2>
 
-       <div className="w-full md:w-160 max-w-[1200px] lg:max-w-[1800px] mx-auto bg-[url('/assets/countdown-bg.png')] bg-no-repeat bg-center bg-[length:100%_100%] md:bg-[length:100%_100%] md:aspect-auto  aspect-[527/159] h-[115px] md:h-[180px] relative">
+       <div className="w-full md:w-160 max-w-[1200px] lg:max-w-[1800px] mx-auto bg-[url('/assets/countdown-bg.png')] bg-no-repeat bg-center bg-[length:100%_100%] md:bg-[length:100%_100%] md:aspect-auto  aspect-[527/159] h-[115px] md:h-[140px] relative">
        
        
         {/* Days */}
@@ -81,13 +81,13 @@ export default function MarriageCountdown() {
           <p className="font-cormorant-garamond text-[#775A19] text-[10px] sm:text-3xl md:text-[15px] lg:text-[15px] leading-none jacques-francois-regular uppercase">sec</p>
         </div>
       </div>
-     <div className="flex flex-col justify-center items-center">
+     {/* <div className="flex flex-col justify-center items-center">
        <img
               src="/assets/countdown_bottom.png"
               alt="Wedding Logo"
               className="w-[100px] lg:w-[140px]"
             />
-     </div>
+     </div> */}
     </section>
   );
 }
