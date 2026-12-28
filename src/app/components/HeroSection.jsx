@@ -19,7 +19,7 @@ export default function HeroSection({ onSideChange }) {
       <div
         className=" absolute inset-0 z-0 w-full
     bg-[#faf4e8]
-     bg-[url('/assets/mobile_hero_bg.webp')]
+     bg-[url('/assets/mobile_hero_bg3.webp')]
    lg:bg-[url('/assets/hero_bg2.webp')]
     bg-top bg-no-repeat
     bg-[length:100%_auto]
@@ -56,7 +56,7 @@ export default function HeroSection({ onSideChange }) {
             className="mt-70 w-[50px] sm:w-[65px] md:w-[90px] lg:w-[150px]"
           />
 
-          <p className="font-['Cormorant_Garamond'] text-[#5C5140] text-[6px] md:text-[8px] uppercase tracking-[0.14em] leading-none">
+          <p className="eb-garamond text-[#B35800] text-[18px] md:text-[18px] leading-none">
             With the heavenly blessings of God
           </p>
 
@@ -64,25 +64,25 @@ export default function HeroSection({ onSideChange }) {
             ________
           </span>
 
-          <p className="font-['Cormorant_Garamond'] text-[#5C5140] text-[14px] md:text-[20px] tracking-[0.14em] leading-none">
+          <p className="eb-garamond text-[#B35800] text-[20px] md:text-[20px] tracking-[0.14em] leading-none">
             Khurana Family
           </p>
 
-          <p className="font-['Cormorant_Garamond'] text-[#5C5140] text-[18px] md:text-[20px] uppercase tracking-[0.14em] leading-none">
+          <p className="eb-garamond text-[#B35800] text-[26px] md:text-[28px] uppercase tracking-[0.14em] leading-none font-semibold">
             Invite
           </p>
 
-          <p className="font-['Cormorant_Garamond'] text-[#5C5140] text-[6px] md:text-[8px] uppercase tracking-[0.14em] leading-none">
+          <p className="eb-garamond text-[#B35800] text-[18px] md:text-[8px]  leading-none">
             You to join us in the wedding celebrations of
           </p>
 
-          <p className="font-['Cormorant_Garamond'] text-[#5C5140] text-[14px] md:text-[20px] uppercase tracking-[0.14em] leading-none">
+          <p className="eb-garamond text-[#B35800] text-[32px] md:text-[20px] uppercase  leading-none text-center">
             NIPUNN KHURANA
           </p>
 
-          <p className="text-[#5C5140] text-[30px]">&</p>
+          <p className="eb-garamond text-[#B35800] text-[30px]">&</p>
 
-          <p className="font-['Cormorant_Garamond'] text-[#5C5140] text-[14px] md:text-[20px] uppercase tracking-[0.14em] leading-none">
+          <p className="eb-garamond text-[#B35800] text-[32px] md:text-[20px] uppercase leading-none text-center">
             MUSKAAN SHARMA
           </p>
         </div>
@@ -92,7 +92,7 @@ export default function HeroSection({ onSideChange }) {
             <div className="flex items-center justify-center gap-3">
               <span className="text-[#B99A52] text-[25px]">✦</span>
 
-              <h2 className="font-['Cormorant_Garamond'] text-[#5C5140] text-[18px] md:text-[20px] uppercase tracking-[0.14em] leading-none">
+              <h2 className="eb-garamond text-[#B35800] text-[18px] md:text-[20px] uppercase tracking-[0.14em] leading-none">
                 Scratch to Reveal
               </h2>
 
@@ -112,7 +112,11 @@ export default function HeroSection({ onSideChange }) {
             </div>
           )}
         </div>
-
+ <img
+            src="/assets/khurana_hero_bottom.webp"
+            alt="Wedding Logo"
+            className="w-full mt-6"
+          />
         {/* <ParchmentScroll /> */}
         {/* <Story /> */}
         {/* <ShivHand /> */}

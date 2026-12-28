@@ -1,6 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Parisienne&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Parisienne&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond&display=swap');
 @import "tailwindcss";
 :root {
   --background: #ffffff;
@@ -53,6 +54,10 @@ body {
 .parisienne-regular {
   font-family: "Parisienne", cursive;
 }
+
+
+.eb-garamond {
+  font-family: "EB Garamond", serif;}
 
 @keyframes unrollParchmentSheet {
   0% {
