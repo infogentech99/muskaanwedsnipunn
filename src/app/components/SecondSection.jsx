@@ -47,8 +47,8 @@ export default function SecondSection() {
               </h3>
 
               <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] jacques-francois-regular m-0 max-w-[280px]">
-                UDMAN HOTELS &RESORTS By ferns & petals National highway 8
-                Mahipalpur Near Shiv Murti Delhi -110030
+                UDMAN HOTELS & RESORTS <br/> By ferns & petals, National highway <br/> 8
+                Mahipalpur Near Shiv Murti,<br/> New Delhi-110030
               </p>
               <a
                 href="https://maps.app.goo.gl/ZLYkKxpi92yjUbvj6"

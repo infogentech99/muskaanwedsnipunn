@@ -46,11 +46,11 @@ export default function HeroSection() {
           </p>
           <div className="w-[30%] h-[1px] bg-[#B35800] mx-auto my-4" />
 
-          <p className="eb-garamond text-[#B35800] text-[20px] md:text-[20px] tracking-[0.14em] leading-none">
+          <p className="eb-garamond text-[#B35800] text-[26px] md:text-[28px] tracking-[0.14em] leading-none font-semibold">
             Khurana Family
           </p>
 
-          <p className="eb-garamond text-[#B35800] text-[26px] md:text-[28px] uppercase tracking-[0.14em] leading-none font-semibold mt-6">
+          <p className="eb-garamond text-[#B35800] text-[20px] md:text-[20px] uppercase tracking-[0.14em] leading-none font-semibold mt-6">
             Invites
           </p>
 
@@ -73,7 +73,7 @@ export default function HeroSection() {
             Muskaan Sharma
           </p> */}
           <img
-            src="/assets/Muskaanname.png"
+            src="/assets/muskaanname.png"
             alt="Muskaan Sharma"
             className="w-[240px] md:w-[300px] h-auto object-contain mx-auto"
           />

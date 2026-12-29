@@ -32,12 +32,12 @@ export default function ScratchText({ onReveal }) {
 
       const gradient = ctx.createLinearGradient(0, 0, width, height);
 
-      gradient.addColorStop(0, "#EFAF24");
-      gradient.addColorStop(0.15, "#EFAF24");
-      gradient.addColorStop(0.35, "#EFAF24");
-      gradient.addColorStop(0.55, "#EFAF24");
-      gradient.addColorStop(0.75, "#EFAF24");
-      gradient.addColorStop(1, "#EFAF24");
+      gradient.addColorStop(0, "#A83232");
+      gradient.addColorStop(0.15, "#A83232");
+      gradient.addColorStop(0.35, "#A83232");
+      gradient.addColorStop(0.55, "#A83232");
+      gradient.addColorStop(0.75, "#A83232");
+      gradient.addColorStop(1, "#A83232");
 
       ctx.fillStyle = gradient;
       ctx.fillRect(0, 0, width, height);
@@ -72,7 +72,7 @@ export default function ScratchText({ onReveal }) {
 
       // Text
       ctx.fillStyle = "#f5f5f5";
-      ctx.font = "bold 20px Georgia";
+      ctx.font = "bold 22px Georgia";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
       ctx.fillText("✨ Scratch to Reveal ✨", width / 2, height / 2);
@@ -288,7 +288,7 @@ export default function ScratchText({ onReveal }) {
     <div
       className="relative inline-block overflow-hidden rounded-full select-none mt-3"
       style={{
-        width: "240px",
+        width: "280px",
         height: "45px",
       }}
     >
