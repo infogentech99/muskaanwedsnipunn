@@ -47,17 +47,17 @@ export default function SecondSection() {
               </h3>
 
               <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] jacques-francois-regular m-0 max-w-[280px]">
-                FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur,
-                Mahipalpur Farms, DLF Farms, New Delhi, Delhi 110030
+                UDMAN HOTELS &RESORTS By ferns & petals National highway 8
+                Mahipalpur Near Shiv Murti Delhi -110030
               </p>
               <a
-                  href="https://maps.app.goo.gl/ZLYkKxpi92yjUbvj6"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond  tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px] m-2"
-                >
-                  Get Direction
-                </a>
+                href="https://maps.app.goo.gl/ZLYkKxpi92yjUbvj6"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond  tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px] m-2"
+              >
+                Get Direction
+              </a>
             </div>
           </div>
         </section>
