@@ -1,4 +1,4 @@
-import RSVP from "./RSVP";
+
 
 export default function SecondSection() {
   const weddingInfo = [
@@ -8,18 +8,6 @@ export default function SecondSection() {
       description:
         "Stay prepared for the weather during the wedding celebrations. Check the expected temperature and conditions before travelling.",
     },
-    // {
-    //   title: "Parking",
-    //   image: "/assets/parking.png",
-    //   description:
-    //     "Convenient parking arrangements will be available at the wedding venue for all our guests.",
-    // },
-    // {
-    //   title: "Gifts",
-    //   image: "/assets/gift.png",
-    //   description:
-    //     "Your presence, love and blessings are the most precious gifts we could ever receive.",
-    // },
   ];
 
   return (
@@ -27,28 +15,19 @@ export default function SecondSection() {
       <div
         className=" w-full
     bg-[#faf4e8]
-     bg-[url('/assets/second_bg.webp')]
+     bg-[url('/assets/bg.webp')]
   
     bg-top bg-no-repeat
     bg-[length:100%_auto]
     lg:bg-[length:100%_auto]"
       >
-        {/* <RSVP /> */}
-
-        {/* <p className="text-[12px] md:text-2xl text-[#5A4D33] jacques-francois-regular uppercase tracking-[4px] font-semibold text-center mt-20">
-          GUEST INFORMATION
-        </p>
-        <h2 className="text-[#5A4D33] parisienne-regular text-center md:text-4xl text-[30px] lg:text-[60px] leading-tight mt-2">
-          Your Guide to the Celebration
-        </h2> */}
-
-        <section className="w-full px-4 md:px-6 pt-8 mt-10">
-           <p className="text-[12px] md:text-2xl text-[#B35800] eb-garamond uppercase tracking-[4px] font-semibold text-center">
-          GUEST INFORMATION
-        </p>
-        <h2 className="text-[#B35800] eb-garamond text-center md:text-4xl text-[30px] lg:text-[60px] leading-tight mt-2">
-          Your Guide to the Celebration
-        </h2>
+        <section className="w-full px-4 md:px-6 pt-8 mt-20">
+          <p className="text-[12px] md:text-2xl text-[#B35800] eb-garamond uppercase tracking-[4px] font-semibold text-center">
+            GUEST INFORMATION
+          </p>
+          <h2 className="text-[#B35800] eb-garamond text-center md:text-4xl text-[30px] lg:text-[60px] leading-tight mt-2">
+            Your Guide to the Celebration
+          </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-[1200px] mx-auto mt-12">
             {weddingInfo.map((item, index) => (
               <div
@@ -73,25 +52,13 @@ export default function SecondSection() {
           </div>
         </section>
 
-        <div className="flex flex-col justify-center items-center my-14">
-          {/* <img
-            src="/assets/shiva_img.webp"
-            alt="Wedding Logo"
-            className="w-1/3"
-          /> */}
-        </div>
-        {/* <p className="text-[27px] md:text-4xl text-[#5A4D33] jacques-francois-regular tracking-[4px] text-center ">
-          Blessed Beginnings
-        </p> */}
-        <h2 className="text-[#B35800]  eb-garamond text-center md:text-xl text-[16px] lg:text-[20px] leading-tight mt-2 px-4">
+       
+        
+        <h2 className="text-[#B35800]  eb-garamond text-center md:text-xl text-[16px] lg:text-[20px] leading-tight mt-32 px-4">
           Our families are excited that you are able to join us in celebrating
           what we hope will be one of the happiest days of our lives.
         </h2>
 
-        {/* <h2 className="text-[#5A4D33]  jacques-francois-regular text-center md:text-xl text-[12px] lg:text-[20px] leading-tight mt-12 px-2">
-          Our families are excited that you are able to join us in celebrating
-          what we hope will be one of the happiest days of our lives.{" "}
-        </h2> */}
 
         <div className="flex flex-col justify-center items-center md:mt-22 mt-12">
           <a
@@ -127,7 +94,7 @@ export default function SecondSection() {
         <img
           src="/assets/temp_bottom.webp"
           alt="Wedding Logo"
-          className="w-full mt-4"
+          className="w-full mt-12"
         />
       </div>
     </>

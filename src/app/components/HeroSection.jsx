@@ -3,11 +3,9 @@
 import { useState } from "react";
 import MarriageCountdown from "./MarriageCountdown";
 import ScratchText from "./ScratchText";
-import Story from ".//Story";
 import Events from "./Events";
-import ShivHand from "./ShivHand";
 
-export default function HeroSection({ onSideChange }) {
+export default function HeroSection() {
   const [revealed, setRevealed] = useState(false);
 
   return (
@@ -25,22 +23,9 @@ export default function HeroSection({ onSideChange }) {
     bg-[length:100%_auto]
     lg:bg-[length:100%_auto]"
       />
-      {/* <div className="pointer-events-none fixed inset-0 z-20 h-screen w-screen">
-        <RoseHeroTemp />
-      </div> */}
-      {/* ================= CONTENT ================= */}
 
       <div className="relative z-10 flex w-full flex-1 flex-col items-center  pt-6 md:pt-10">
-        {/* ================= GANESH ================= */}
-
-        {/* ================= WEDDING LOGO ================= */}
-        <div className="mt-0 flex flex-col items-center text-center md:mt-8 lg:mt-12">
-          {/* <img
-            src="/assets/ganesh.png"
-            alt="Wedding Logo"
-            className="w-[70px] md:w-[80px] lg:w-[120px]"
-          /> */}
-        </div>
+        <div className="mt-0 flex flex-col items-center text-center md:mt-8 lg:mt-12"></div>
         <div className="mt-2 flex flex-col items-center text-center md:mt-10 lg:mt-14">
           <img
             src="/assets/logo.png"
@@ -49,7 +34,7 @@ export default function HeroSection({ onSideChange }) {
           />
         </div>
 
-        <div className="flex flex-col items-center justify-center gap-4">
+        <div className="flex flex-col items-center justify-center gap-4 mt-10">
           <img
             src="/assets/aum.png"
             alt="Wedding Logo"
@@ -59,73 +44,50 @@ export default function HeroSection({ onSideChange }) {
           <p className="eb-garamond text-[#B35800] text-[18px] md:text-[18px] leading-none">
             With the heavenly blessings of God
           </p>
-
-          <span className="text-[#B99A52] text-[6px] md:text-[8px]">
-            ________
-          </span>
-
+<div className="w-[30%] h-[1px] bg-[#B35800] mx-auto my-4" />
+          
           <p className="eb-garamond text-[#B35800] text-[20px] md:text-[20px] tracking-[0.14em] leading-none">
             Khurana Family
           </p>
 
-          <p className="eb-garamond text-[#B35800] text-[26px] md:text-[28px] uppercase tracking-[0.14em] leading-none font-semibold">
+          <p className="eb-garamond text-[#B35800] text-[26px] md:text-[28px] uppercase tracking-[0.14em] leading-none font-semibold mt-6">
             Invite
           </p>
 
-          <p className="eb-garamond text-[#B35800] text-[18px] md:text-[8px]  leading-none">
+          <p className="eb-garamond text-[#B35800] text-[18px] md:text-[8px]  leading-none my-6">
             You to join us in the wedding celebrations of
           </p>
 
-          <p className="eb-garamond text-[#B35800] text-[32px] md:text-[20px] uppercase  leading-none text-center">
+          <p className="eb-garamond text-[#B35800] text-[32px] md:text-[20px] uppercase italic  leading-none text-center">
             NIPUNN KHURANA
           </p>
 
           <p className="eb-garamond text-[#B35800] text-[30px]">&</p>
 
-          <p className="eb-garamond text-[#B35800] text-[32px] md:text-[20px] uppercase leading-none text-center">
+          <p className="eb-garamond text-[#B35800] text-[32px] md:text-[20px] italic uppercase leading-none text-center">
             MUSKAAN SHARMA
           </p>
         </div>
+        <div className=" flex flex-col items-center justify-center bg-[url('/assets/scratch_bg.webp')] bg-cover bg-center bg-no-repeat h-40 w-92 pt-4 mt-16">
+          <p className="font-['Cormorant_Garamond'] text-[#AF630E] text-[14px] md:text-[20px] uppercase tracking-[1px] leading-none font-semibold">
+            Scratch to Reveal
+          </p>
 
-        <div className="mt-30 flex w-full max-w-[500px] flex-col items-center justify-center gap-4 md:mt-220 lg:mt-360 3xl:mt-220">
-          <div className=" flex flex-col items-center justify-center bg-[url('/assets/scratch_bg.png')] bg-cover bg-center bg-no-repeat h-39 w-92">
-            <div className="flex items-center justify-center gap-3">
-              <span className="text-[#B99A52] text-[25px]">✦</span>
-
-              <h2 className="eb-garamond text-[#B35800] text-[18px] md:text-[20px] uppercase tracking-[0.14em] leading-none">
-                Scratch to Reveal
-              </h2>
-
-              <span className="text-[#B99A52] text-[25px]">✦</span>
-            </div>
-
-            <p className="parisienne-regular text-[#77664D] text-[17px] md:text-[18px] leading-tight mb-1">
-              A little surprise awaits...
-            </p>
-
-            <ScratchText onReveal={() => setRevealed(true)} />
-          </div>
-
-          {revealed && (
-            <div className="countdown-fade-in">
-              <MarriageCountdown />
-            </div>
-          )}
+          <ScratchText onReveal={() => setRevealed(true)} />
         </div>
- <img
-            src="/assets/khurana_hero_bottom.webp"
-            alt="Wedding Logo"
-            className="w-full mt-6"
-          />
-        {/* <ParchmentScroll /> */}
-        {/* <Story /> */}
-        {/* <ShivHand /> */}
-        <Events />
-        {/* <img
-          src="/assets/events_bottom.webp"
+
+        {revealed && (
+          <div className="countdown-fade-in">
+            <MarriageCountdown />
+          </div>
+        )}
+        <img
+          src="/assets/khurana_hero_bottom.webp"
           alt="Wedding Logo"
-          className="w-full"
-        /> */}
+          className="w-full mt-6"
+        />
+
+        <Events />
       </div>
     </section>
   );

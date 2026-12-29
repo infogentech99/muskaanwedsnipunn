@@ -32,7 +32,7 @@ export default function IntroVideo({ onFinish }) {
   }, [show]);
 
   useEffect(() => {
-    // silently preload video in background so click-to-play feels instant
+   
     if (videoRef.current) {
       videoRef.current.load();
     }

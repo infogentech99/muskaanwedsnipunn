@@ -17,8 +17,8 @@ export default function ScratchText({ onReveal }) {
 
     const ctx = canvas.getContext("2d");
 
-    const width = 670;
-    const height = 130;
+    const width = 320;
+    const height = 70; // container height se match
 
     canvas.width = width;
     canvas.height = height;
@@ -30,96 +30,54 @@ export default function ScratchText({ onReveal }) {
     const drawLayer = () => {
       ctx.globalCompositeOperation = "source-over";
 
-      // Golden background
       const gradient = ctx.createLinearGradient(0, 0, width, height);
 
-      gradient.addColorStop(0, "#C99A55");
-      gradient.addColorStop(0.2, "#F8E5B3");
-      gradient.addColorStop(0.5, "#DDB66F");
-      gradient.addColorStop(0.8, "#F5DDA7");
-      gradient.addColorStop(1, "#BD8B45");
+      gradient.addColorStop(0, "#EFAF24");
+      gradient.addColorStop(0.15, "#EFAF24");
+      gradient.addColorStop(0.35, "#EFAF24");
+      gradient.addColorStop(0.55, "#EFAF24");
+      gradient.addColorStop(0.75, "#EFAF24");
+      gradient.addColorStop(1, "#EFAF24");
 
       ctx.fillStyle = gradient;
       ctx.fillRect(0, 0, width, height);
 
-      // Metallic shine
-      const shine = ctx.createLinearGradient(0, 0, width, height);
+      // Metallic texture
+      ctx.globalAlpha = 0.18;
 
-      shine.addColorStop(0, "rgba(255,255,255,0.25)");
-      shine.addColorStop(0.5, "rgba(255,245,205,0.55)");
-      shine.addColorStop(1, "rgba(255,255,255,0.15)");
+      for (let i = 0; i < 5000; i++) {
+        ctx.fillStyle =
+          Math.random() > 0.5 ? "rgba(255,255,255,.9)" : "rgba(120,80,0,.8)";
+        ctx.fillRect(Math.random() * width, Math.random() * height, 1, 1);
+      }
+
+      ctx.globalAlpha = 1;
+
+      // Shine
+      const shine = ctx.createLinearGradient(0, 0, width, 0);
+
+      shine.addColorStop(0, "transparent");
+      shine.addColorStop(0.45, "rgba(255,255,255,.15)");
+      shine.addColorStop(0.5, "rgba(255,255,255,.55)");
+      shine.addColorStop(0.55, "rgba(255,255,255,.15)");
+      shine.addColorStop(1, "transparent");
 
       ctx.fillStyle = shine;
       ctx.fillRect(0, 0, width, height);
 
-      // Golden texture and sparkles
-      for (let i = 0; i < 1000; i++) {
-        const x = Math.random() * width;
-        const y = Math.random() * height;
-        const size = Math.random() * 2 + 0.5;
+      // Border
+      ctx.strokeStyle = "rgba(255,255,255,.25)";
+      ctx.lineWidth = 1;
+      ctx.strokeRect(0.5, 0.5, width - 1, height - 1);
 
-        ctx.fillStyle =
-          Math.random() > 0.4
-            ? "rgba(255,255,255,0.45)"
-            : "rgba(120,75,20,0.15)";
+      // Text
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 20px Georgia";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("✨ Scratch to Reveal ✨", width / 2, height / 2);
 
-        ctx.beginPath();
-        ctx.arc(x, y, size, 0, Math.PI * 2);
-        ctx.fill();
-      }
-
-      // Outer border
-      ctx.strokeStyle = "#A8793D";
-      ctx.lineWidth = 5;
-      ctx.strokeRect(5, 5, width - 10, height - 10);
-
-      // Inner border
-      ctx.strokeStyle = "rgba(255,245,210,0.8)";
-      ctx.lineWidth = 2;
-      ctx.strokeRect(14, 14, width - 28, height - 28);
-
-      // Decorative corners
-      const drawCorner = (x, y, sx, sy) => {
-        ctx.save();
-
-        ctx.translate(x, y);
-        ctx.scale(sx, sy);
-
-        ctx.fillStyle = "rgba(120,75,30,0.4)";
-        ctx.font = "bold 23px Georgia";
-        ctx.textAlign = "center";
-
-        ctx.fillText("❧", 0, 15);
-
-        ctx.restore();
-      };
-
-      drawCorner(28, 25, 1, 1);
-      drawCorner(width - 28, 25, -1, 1);
-      drawCorner(28, height - 25, 1, -1);
-      drawCorner(width - 28, height - 25, -1, -1);
-
-      // Main Heading
-      // ctx.textAlign = "center";
-      // ctx.textBaseline = "middle";
-
-      // ctx.fillStyle = "#68401F";
-      // ctx.font = "bold 32px Georgia";
-
-      // ctx.fillText("✦  Scratch to Reveal  ✦", width / 2, 43);
-
-      // Main Heading - Perfect Center
-ctx.textAlign = "center";
-ctx.textBaseline = "middle";
-
-ctx.fillStyle = "#68401F";
-ctx.font = "bold 32px Georgia";
-
-ctx.fillText(
-  "✦ Scratch to Reveal ✦",
-  width / 2,
-  height / 2
-);
+      ctx.globalCompositeOperation = "destination-out";
     };
 
     drawLayer();
@@ -177,17 +135,14 @@ ctx.fillText(
         ctx.lineWidth = Math.random() * 2 + 1;
 
         ctx.beginPath();
-
         ctx.moveTo(
           x + (Math.random() - 0.5) * 20,
           y + (Math.random() - 0.5) * 20,
         );
-
         ctx.lineTo(
           x + (Math.random() - 0.5) * 35,
           y + (Math.random() - 0.5) * 35,
         );
-
         ctx.stroke();
       }
 
@@ -197,20 +152,14 @@ ctx.fillText(
       ctx.restore();
     };
 
-    // ==========================
-    // AUTO REVEAL
-    // ==========================
-
     const reveal = () => {
       if (completed) return;
 
       completed = true;
 
       console.log("REVEALED");
+      onRevealRef.current?.(); // countdown show trigger
 
-      onRevealRef.current?.();
-
-      // First confetti
       confetti({
         particleCount: 300,
         spread: 100,
@@ -220,16 +169,18 @@ ctx.fillText(
         ticks: 250,
         origin: { x: 0.5, y: 0.5 },
         colors: [
-          "#775A19",
-          "#775A19",
-          "#775A19",
-          "#775A19",
-          "#775A19",
-          "#775A19",
+          "#EFAF24",
+          "#EFAF24",
+          "#EFAF24",
+          "#EFAF24",
+          "#EFAF24",
+          "#EFAF24",
+          "#EFAF24",
+          "#EFAF24",
+          "#EFAF24",
         ],
       });
 
-      // Second confetti
       setTimeout(() => {
         confetti({
           particleCount: 100,
@@ -242,7 +193,6 @@ ctx.fillText(
         });
       }, 150);
 
-      // Fade out canvas
       canvas.style.transition = "opacity .5s ease";
       canvas.style.opacity = "0";
 
@@ -252,15 +202,10 @@ ctx.fillText(
       }, 500);
     };
 
-    // ==========================
-    // CHECK SCRATCH PROGRESS
-    // ==========================
-
     const checkScratch = () => {
       if (completed) return;
 
       const imageData = ctx.getImageData(0, 0, width, height);
-
       const pixels = imageData.data;
 
       let transparent = 0;
@@ -272,21 +217,15 @@ ctx.fillText(
       const scratched = transparent / (width * height);
 
       // Reveal after 40%
-      if (scratched > 0.2) {
+      if (scratched > 0.3) {
         reveal();
       }
     };
 
-    // ==========================
-    // MOUSE / TOUCH POSITION
-    // ==========================
-
     const getPos = (e) => {
       const rect = canvas.getBoundingClientRect();
-
       const scaleX = width / rect.width;
       const scaleY = height / rect.height;
-
       const point = e.touches && e.touches.length ? e.touches[0] : e;
 
       return {
@@ -295,7 +234,6 @@ ctx.fillText(
       };
     };
 
-    // Start scratching
     const start = (e) => {
       if (completed) return;
 
@@ -310,7 +248,6 @@ ctx.fillText(
       checkScratch();
     };
 
-    // Move scratching
     const move = (e) => {
       if (!drawing || completed) return;
 
@@ -322,28 +259,20 @@ ctx.fillText(
       checkScratch();
     };
 
-    // Stop scratching
     const end = () => {
       drawing = false;
     };
 
-    // Mouse events
+    // Mouse
     canvas.addEventListener("mousedown", start);
     canvas.addEventListener("mousemove", move);
     window.addEventListener("mouseup", end);
 
-    // Touch events
-    canvas.addEventListener("touchstart", start, {
-      passive: false,
-    });
-
-    canvas.addEventListener("touchmove", move, {
-      passive: false,
-    });
-
+    // Touch
+    canvas.addEventListener("touchstart", start, { passive: false });
+    canvas.addEventListener("touchmove", move, { passive: false });
     window.addEventListener("touchend", end);
 
-    // Cleanup
     return () => {
       canvas.removeEventListener("mousedown", start);
       canvas.removeEventListener("mousemove", move);
@@ -357,35 +286,31 @@ ctx.fillText(
 
   return (
     <div
-      className="relative block w-full max-w-[300px] overflow-hidden rounded-md select-none mx-0 p-0"
+      className="relative inline-block overflow-hidden rounded-full select-none mt-3"
       style={{
-        aspectRatio: "670 / 140",
-        lineHeight: 0,
+        width: "240px",
+        height: "45px",
       }}
     >
       {/* Hidden Text */}
       <div
-        className="absolute inset-0 flex items-center justify-center border bg-white rounded-[12px]"
+        className="absolute inset-0 flex items-center justify-center border bg-white rounded-full"
         style={{
-          color: "#775A19",
+          color: "#AF630E",
           fontFamily: "EB Garamond, serif",
           fontWeight: 600,
-          fontSize: "clamp(24px, 4.5vw, 26px)",
+          fontSize: "20px",
           letterSpacing: ".5px",
           textShadow: "0 1px 6px rgba(255,215,0,.35)",
         }}
       >
-        2<sup className="text-[16px] pr-2">nd</sup> February
+        10<sup className="text-[14px] mr-2">th </sup>
+        February 2027
       </div>
 
-      {/* Scratch Canvas */}
       <canvas
         ref={canvasRef}
-        className="absolute inset-0 block w-full h-full touch-none cursor-pointer"
-        style={{
-          margin: 0,
-          padding: 0,
-        }}
+        className="absolute inset-0 w-full h-full touch-none cursor-pointer"
       />
 
       {/* Shine Animation */}
