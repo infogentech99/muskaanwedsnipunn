@@ -64,22 +64,22 @@ export default function Events() {
               <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1">
                 At Pool Side
               </p>
-              <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
+              {/* <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
                 UDMAN HOTELS & RESORTS
-              </p>
-              <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1 text-center">
+              </p> */}
+              {/* <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1 text-center">
                 FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur,
                 Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
-              </p>
+              </p> */}
               <div className="flex flex-col items-center justify-center">
-                <a
+                {/* <a
                   href="https://maps.app.goo.gl/ZLYkKxpi92yjUbvj6"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond  tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
                 >
                   Get Direction
-                </a>
+                </a> */}
               </div>
             </div>
 
@@ -116,22 +116,22 @@ export default function Events() {
               <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1">
                 At Pool Side
               </p>
-              <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
+              {/* <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
                 UDMAN HOTELS & RESORTS
-              </p>
-              <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1 text-center">
+              </p> */}
+              {/* <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1 text-center">
                 FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur,
                 Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
-              </p>
+              </p> */}
               <div className="flex flex-col items-center justify-center">
-                <a
+                {/* <a
                   href="https://maps.app.goo.gl/ZLYkKxpi92yjUbvj6"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond  tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
                 >
                   Get Direction
-                </a>
+                </a> */}
               </div>
             </div>
 
@@ -168,22 +168,22 @@ export default function Events() {
               <p className="text-white eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1">
                 At Utsav Hall
               </p>
-              <p className="text-[#FFE9C3] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
+              {/* <p className="text-[#FFE9C3] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
                 UDMAN HOTELS & RESORTS
               </p>
-              <p className="text-white eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1 text-center">
+              {/* <p className="text-white eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1 text-center">
                 FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur,
                 Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
-              </p>
+              </p> */}
               <div className="flex flex-col items-center justify-center">
-                <a
+                {/* <a
                   href="https://maps.app.goo.gl/ZLYkKxpi92yjUbvj6"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond  tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
                 >
                   Get Direction
-                </a>
+                </a> */}
               </div>
             </div>
 
@@ -213,22 +213,22 @@ export default function Events() {
               <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1">
                 Taron Ki Chaanv Mein
               </p>
-              <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
+              {/* <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
                 UDMAN HOTELS & RESORTS
-              </p>
-              <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1 text-center">
+              </p> */}
+              {/* <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1 text-center">
                 FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur,
                 Chhatarpur Farms, DLF Farms, New Delhi, Delhi 110030
-              </p>
+              </p> */}
               <div className="flex flex-col items-center justify-center">
-                <a
+                {/* <a
                   href="https://maps.app.goo.gl/ZLYkKxpi92yjUbvj6"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond  tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
                 >
                   Get Direction
-                </a>
+                </a> */}
               </div>
             </div>
 

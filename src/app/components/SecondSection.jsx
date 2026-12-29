@@ -1,15 +1,4 @@
-
-
 export default function SecondSection() {
-  const weddingInfo = [
-    {
-      title: "Weather",
-      image: "/assets/blessing.webp",
-      description:
-        "Stay prepared for the weather during the wedding celebrations. Check the expected temperature and conditions before travelling.",
-    },
-  ];
-
   return (
     <>
       <div
@@ -28,37 +17,55 @@ export default function SecondSection() {
           <h2 className="text-[#B35800] eb-garamond text-center md:text-4xl text-[30px] lg:text-[60px] leading-tight mt-2">
             Your Guide to the Celebration
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-[1200px] mx-auto mt-12">
-            {weddingInfo.map((item, index) => (
-              <div
-                key={index}
-                className="bg-[#F9F4E9]/90 border border-[#D9C9A9] rounded-xl px-6 py-5 min-h-[220px] flex flex-col items-center text-center shadow-sm"
-              >
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  className="w-[85px] h-[65px] object-contain mb-2"
-                />
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-[900px] mx-auto mt-12">
+            <div className="bg-[#F9F4E9]/90 border border-[#D9C9A9] rounded-xl px-6 py-5 min-h-[220px] flex flex-col items-center text-center shadow-sm">
+              <img
+                src="/assets/blessing.webp"
+                alt="Weather"
+                className="w-[85px] h-[65px] object-contain mb-2"
+              />
 
-                <h3 className="text-[19px] tracking-[0.12em] text-[#5A4D33] jacques-francois-regular mb-3">
-                  {item.title}
-                </h3>
+              <h3 className="text-[19px] tracking-[0.12em] text-[#5A4D33] jacques-francois-regular mb-3">
+                Weather
+              </h3>
 
-                <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] jacques-francois-regular m-0 max-w-[280px]">
-                  {item.description}
-                </p>
-              </div>
-            ))}
+              <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] jacques-francois-regular m-2 max-w-[280px]">
+                Stay prepared for the weather during the wedding celebrations.
+                Check the expected temperature and conditions before travelling.
+              </p>
+            </div>
+
+            <div className="bg-[#F9F4E9]/90 border border-[#D9C9A9] rounded-xl px-6 py-5 min-h-[220px] flex flex-col items-center text-center shadow-sm">
+              <img
+                src="/assets/locationicon.png"
+                alt="Location"
+                className="w-[85px] h-[65px] object-contain mb-2"
+              />
+
+              <h3 className="text-[19px] tracking-[0.12em] text-[#5A4D33] jacques-francois-regular mb-3">
+                Location
+              </h3>
+
+              <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] jacques-francois-regular m-0 max-w-[280px]">
+                FNP Estates, Ashram Marg, Sultanpur Mandi Road, Gadaipur,
+                Mahipalpur Farms, DLF Farms, New Delhi, Delhi 110030
+              </p>
+              <a
+                  href="https://maps.app.goo.gl/ZLYkKxpi92yjUbvj6"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond  tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px] m-2"
+                >
+                  Get Direction
+                </a>
+            </div>
           </div>
         </section>
 
-       
-        
-        <h2 className="text-[#B35800]  eb-garamond text-center md:text-xl text-[16px] lg:text-[20px] leading-tight mt-32 px-4">
+        <h2 className="text-[#B35800]  eb-garamond text-center md:text-xl text-[16px] lg:text-[20px] leading-tight mt-25 px-4">
           Our families are excited that you are able to join us in celebrating
           what we hope will be one of the happiest days of our lives.
         </h2>
-
 
         <div className="flex flex-col justify-center items-center md:mt-22 mt-12">
           <a

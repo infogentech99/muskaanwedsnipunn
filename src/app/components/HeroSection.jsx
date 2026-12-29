@@ -51,25 +51,25 @@ export default function HeroSection() {
           </p>
 
           <p className="eb-garamond text-[#B35800] text-[26px] md:text-[28px] uppercase tracking-[0.14em] leading-none font-semibold mt-6">
-            Invite
+            Invites
           </p>
 
           <p className="eb-garamond text-[#B35800] text-[18px] md:text-[8px]  leading-none my-6">
             You to join us in the wedding celebrations of
           </p>
 
-          <p className="eb-garamond text-[#B35800] text-[32px] md:text-[20px] uppercase italic  leading-none text-center">
-            NIPUNN KHURANA
+          <p className="parisienne-regular text-[#B35800] text-[42px] leading-none text-center">
+            Nipunn khurana
           </p>
 
           <p className="eb-garamond text-[#B35800] text-[30px]">&</p>
 
-          <p className="eb-garamond text-[#B35800] text-[32px] md:text-[20px] italic uppercase leading-none text-center">
-            MUSKAAN SHARMA
+          <p className="parisienne-regular text-[#B35800] text-[42px] leading-none text-center">
+            Muskaan Sharma
           </p>
         </div>
         <div className=" flex flex-col items-center justify-center bg-[url('/assets/scratch_bg.webp')] bg-cover bg-center bg-no-repeat h-40 w-92 pt-4 mt-16">
-          <p className="font-['Cormorant_Garamond'] text-[#AF630E] text-[14px] md:text-[20px] uppercase tracking-[1px] leading-none font-semibold">
+          <p className="font-['Cormorant_Garamond'] text-[#693b07] text-[16px] md:text-[20px] uppercase tracking-[1px] leading-none font-semibold">
             Scratch to Reveal
           </p>
 

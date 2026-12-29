@@ -71,7 +71,7 @@ export default function ScratchText({ onReveal }) {
       ctx.strokeRect(0.5, 0.5, width - 1, height - 1);
 
       // Text
-      ctx.fillStyle = "#ffffff";
+      ctx.fillStyle = "#f5f5f5";
       ctx.font = "bold 20px Georgia";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
