@@ -111,7 +111,7 @@ export default function Events() {
 
               <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] mt-2 text-center">
                 10th February 2027
-                <br /> 12:00 PM Noon
+                <br /> 12:00 Noon
               </p>
               <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1">
                 At Pool Side
@@ -211,7 +211,7 @@ export default function Events() {
                 11th February2027 <br /> 4:00 AM
               </p>
               <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1">
-                Taaron Ki Chhaon Mein
+                Taron Ki Chaanv Mein
               </p>
               <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
                 UDMAN HOTELS & RESORTS
