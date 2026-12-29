@@ -44,8 +44,8 @@ export default function HeroSection() {
           <p className="eb-garamond text-[#B35800] text-[18px] md:text-[18px] leading-none">
             With the heavenly blessings of God
           </p>
-<div className="w-[30%] h-[1px] bg-[#B35800] mx-auto my-4" />
-          
+          <div className="w-[30%] h-[1px] bg-[#B35800] mx-auto my-4" />
+
           <p className="eb-garamond text-[#B35800] text-[20px] md:text-[20px] tracking-[0.14em] leading-none">
             Khurana Family
           </p>
@@ -58,15 +58,25 @@ export default function HeroSection() {
             You to join us in the wedding celebrations of
           </p>
 
-          <p className="parisienne-regular text-[#B35800] text-[42px] leading-none text-center">
+          {/* <p className="parisienne-regular text-[#B35800] text-[42px] leading-none text-center">
             Nipunn khurana
-          </p>
+          </p> */}
+          <img
+            src="/assets/Nipunname.png"
+            alt="Nipunn Khurana"
+            className="w-[240px] md:w-[300px] object-contain mx-auto"
+          />
 
-          <p className="eb-garamond text-[#B35800] text-[30px]">&</p>
+          <p className="eb-garamond text-[#B35800] text-[38px] -mt-3 leading-none">&</p>
 
-          <p className="parisienne-regular text-[#B35800] text-[42px] leading-none text-center">
+          {/* <p className="parisienne-regular text-[#B35800] text-[42px] leading-none text-center">
             Muskaan Sharma
-          </p>
+          </p> */}
+          <img
+            src="/assets/Muskaanname.png"
+            alt="Muskaan Sharma"
+            className="w-[240px] md:w-[300px] h-auto object-contain mx-auto"
+          />
         </div>
         <div className=" flex flex-col items-center justify-center bg-[url('/assets/scratch_bg.webp')] bg-cover bg-center bg-no-repeat h-40 w-92 pt-4 mt-16">
           <p className="font-['Cormorant_Garamond'] text-[#693b07] text-[16px] md:text-[20px] uppercase tracking-[1px] leading-none font-semibold">
