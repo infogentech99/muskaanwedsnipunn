@@ -54,7 +54,7 @@ export default function Events() {
         <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/bhajan_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-12 mt-8">
-              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#A26700] eb-garamond  italic text-center ">
+              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#A26700]  font-['Great_Vibes'] text-center ">
                 Ring Ceremony
               </p>
 
@@ -67,10 +67,10 @@ export default function Events() {
                   <div className="h-5 md:h-14 w-px bg-[#8D6B2D]" />
 
                   <div className="flex items-start gap-1">
-                    <span className="eb-garamond italic text-6xl md:text-8xl  leading-none text-[#8D6B2D] text-[25px] md:text-[30px] lg:text-[40px]">
+                    <span className="eb-garamond italic text-6xl md:text-8xl  leading-none text-[#A26700] text-[25px] md:text-[30px] lg:text-[40px]">
                       9
                     </span>
-                    <span className="eb-garamond text-base md:text-xl  text-[#8D6B2D] text-[15px]">
+                    <span className="eb-garamond text-base md:text-xl  text-[#A26700] text-[15px]">
                       TH
                     </span>
                   </div>
@@ -131,7 +131,7 @@ export default function Events() {
             </Reveal>
 
             <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 md:mt-0 -mt-6 mb-14">
-              <p className="text-[30px] md:text-5xl lg:text-[50px] text-[#A26700] eb-garamond  italic text-center">
+              <p className="text-[30px] md:text-5xl lg:text-[50px] text-[#A26700] font-['Great_Vibes'] text-center">
                 Haldi
               </p>
 
@@ -144,10 +144,10 @@ export default function Events() {
                   <div className="h-5 md:h-14 w-[1px] bg-[#8D6B2D]" />
 
                   <div className="flex items-start gap-1">
-                    <span className="eb-garamond italic text-6xl md:text-8xl  leading-none text-[#8D6B2D] text-[25px] md:text-[30px] lg:text-[40px]">
+                    <span className="eb-garamond italic text-6xl md:text-8xl  leading-none text-[#A26700] text-[25px] md:text-[30px] lg:text-[40px]">
                       10
                     </span>
-                    <span className="eb-garamond text-base md:text-xl  text-[#8D6B2D] text-[15px]">
+                    <span className="eb-garamond text-base md:text-xl  text-[#A26700] text-[15px]">
                       TH
                     </span>
                   </div>
@@ -208,7 +208,7 @@ export default function Events() {
             </Reveal>
 
             <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 md:mt-0 -mt-6 mb-14">
-              <p className="text-[30px] md:text-5xl lg:text-[50px] text-[#FFE9C3] eb-garamond  italic text-center">
+              <p className="text-[30px] md:text-5xl lg:text-[50px] text-[#FFE9C3] font-['Great_Vibes'] text-center">
                 Wedding
               </p>
 
@@ -221,10 +221,10 @@ export default function Events() {
                   <div className="h-5 md:h-14 w-[1px] bg-[#FFFFFF]" />
 
                   <div className="flex items-start gap-1">
-                    <span className="eb-garamond italic text-6xl md:text-8xl  leading-none text-white text-[25px] md:text-[30px] lg:text-[40px]">
+                    <span className="eb-garamond italic text-6xl md:text-8xl  leading-none text-[#FFE9C3] text-[25px] md:text-[30px] lg:text-[40px]">
                       10
                     </span>
-                    <span className="eb-garamond text-base md:text-xl  text-white text-[15px]">
+                    <span className="eb-garamond text-base md:text-xl  text-[#FFE9C3] text-[15px]">
                       TH
                     </span>
                   </div>
@@ -277,7 +277,7 @@ export default function Events() {
         <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/vidai_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 -mb-55 mt-10 ml-15">
-              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#A26700] eb-garamond  italic text-center">
+              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#A26700] font-['Great_Vibes'] text-center">
                 Vidai
               </p>
 
@@ -290,10 +290,10 @@ export default function Events() {
                   <div className="h-5 md:h-14 w-[1px] bg-[#8D6B2D]" />
 
                   <div className="flex items-start gap-1">
-                    <span className="eb-garamond italic text-6xl md:text-8xl  leading-none text-[#8D6B2D] text-[25px] md:text-[30px] lg:text-[40px]">
+                    <span className="eb-garamond italic text-6xl md:text-8xl  leading-none text-[#A26700] text-[25px] md:text-[30px] lg:text-[40px]">
                       11
                     </span>
-                    <span className="eb-garamond text-base md:text-xl  text-[#8D6B2D] text-[15px]">
+                    <span className="eb-garamond text-base md:text-xl  text-[#A26700] text-[15px]">
                       TH
                     </span>
                   </div>
@@ -305,9 +305,9 @@ export default function Events() {
                   </span>
                 </div>
 
-                <p className="eb-garamond md:text-2xl tracking-[0.08em] text-[#8D6B2D] mt-2 text-[15px] md:text-[20px] lg:text-[25px]">
+                {/* <p className="eb-garamond md:text-2xl tracking-[0.08em] text-[#8D6B2D] mt-2 text-[15px] md:text-[20px] lg:text-[25px]">
                   THURSDAY, 4:00 AM
-                </p>
+                </p> */}
               </div>
 
               <p className="text-[#8D6B2D] eb-garamond  text-[18px] md:text-base lg:text-[25px] py-1">
