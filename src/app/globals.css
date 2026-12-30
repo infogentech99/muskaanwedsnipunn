@@ -6,6 +6,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mea+Culpa&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kings&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bilbo&display=swap');
 @import "tailwindcss";
 :root {
   --background: #ffffff;
@@ -92,11 +97,34 @@ body {
   font-family: "Cormorant Upright", serif;
 }
 
+.mea-culpa-regular {
+  font-family: "Mea Culpa", cursive;
+}
 
+.corinthia-regular {
+  font-family: "Corinthia", cursive;
+}
+
+.corinthia-bold {
+  font-family: "Corinthia", cursive;
+}
+
+.lavishly-yours-regular {
+  font-family: "Lavishly Yours", cursive;
+}
+
+.kings-regular {
+  font-family: "Kings", cursive;
+}
 
 
 .eb-garamond {
   font-family: "EB Garamond", serif;}
+
+.bilbo-regular {
+  font-family: "Bilbo", cursive;
+}
+
 
 @keyframes unrollParchmentSheet {
   0% {

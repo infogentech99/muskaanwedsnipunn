@@ -11,28 +11,28 @@ export default function SecondSection() {
     lg:bg-[length:100%_auto]"
       >
         <section className="w-full px-4 md:px-6 pt-8 mt-20">
-          <p className="text-[12px] md:text-2xl text-[#B35800] eb-garamond uppercase tracking-[4px] font-semibold text-center">
+          {/* <p className="text-[12px] md:text-2xl text-[#B35800] eb-garamond uppercase tracking-[4px] font-semibold text-center">
             GUEST INFORMATION
-          </p>
-          <h2 className="text-[#B35800] font-['Parisienne'] text-center md:text-4xl text-[30px] lg:text-[60px] leading-tight mt-2">
+          </p> */}
+          <h2 className="text-[#B35800] font-['Great_Vibes'] text-center md:text-4xl text-[30px] lg:text-[60px] leading-tight mt-3">
             Your Guide to the Celebration
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-[900px] mx-auto mt-12">
-            <div className="bg-[#F9F4E9]/90 border border-[#D9C9A9] rounded-xl px-6 py-5 min-h-[220px] flex flex-col items-center text-center shadow-sm">
-              <img
+            {/* <div className="bg-[#F9F4E9]/90 border border-[#D9C9A9] rounded-xl px-6 py-5 min-h-[220px] flex flex-col items-center text-center shadow-sm"> */}
+              <div>{/* <img
                 src="/assets/blessing.webp"
                 alt="Weather"
                 className="w-[85px] h-[65px] object-contain mb-2"
-              />
+              /> */}
 
-              <h3 className="text-[19px] tracking-[0.12em] text-[#5A4D33] jacques-francois-regular mb-3">
+              {/* <h3 className="text-[19px] tracking-[0.12em] text-[#5A4D33] jacques-francois-regular mb-3">
                 Weather
               </h3>
 
               <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] font-['Cormorant_Upright'] m-2 max-w-[280px]">
                 Stay prepared for the weather during the wedding celebrations.
                 Check the expected temperature and conditions before travelling.
-              </p>
+              </p> */}
             </div>
 
             <div className="bg-[#F9F4E9]/90 border border-[#D9C9A9] rounded-xl px-6 py-5 min-h-[220px] flex flex-col items-center text-center shadow-sm">
@@ -47,7 +47,7 @@ export default function SecondSection() {
               </h3>
 
               <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] font-['Cormorant_Upright'] m-0 max-w-[280px]">
-                UDMAN HOTELS & RESORTS <br /> NH-8, Mahipalpur,
+                <span className="font-bold">UDMAN HOTELS & RESORTS</span>  <br /> NH-8, Mahipalpur,
                 <br />
                 Adjacent to Shiv Murti, Block R,
                 <br />
@@ -73,6 +73,12 @@ export default function SecondSection() {
         </h2>
 
         <div className="flex flex-col justify-center items-center md:mt-22 mt-12">
+
+          <img
+          src="/assets/temp_bottom.webp"
+          alt="Wedding Logo"
+          className="w-full mt-12"
+        />
           <a
             href="https://invitearc.com/"
             target="_blank"
@@ -83,7 +89,7 @@ export default function SecondSection() {
             <img
               src="/assets/invite.png"
               alt="Wedding Logo"
-              className="md:w-17 w-15"
+              className="md:w-17 w-15 my-9"
             />
           </a>
 
@@ -96,18 +102,18 @@ export default function SecondSection() {
             <img
               src="/assets/instagram.png"
               alt="Instagram"
-              className="object-contain h-3 w-4"
+              className="object-contain h-3 w-4 my-10 -mt-10"
             />
 
-            <span>Follow us on Instagram</span>
+            <span className="-mt-20 ">Follow us on Instagram</span>
           </a>
         </div>
 
-        <img
+        {/* <img
           src="/assets/temp_bottom.webp"
           alt="Wedding Logo"
           className="w-full mt-12"
-        />
+        /> */}
       </div>
     </>
   );
