@@ -47,7 +47,7 @@ export default function SecondSection() {
               </h3>
 
               <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] font-['Cormorant_Upright'] m-0 max-w-[280px]">
-                <span className="font-bold">UDMAN HOTELS & RESORTS</span>  <br /> NH-8, Mahipalpur,
+                <span className="font-bold text-[16px]">UDMAN HOTELS & RESORTS</span>  <br /> NH-8, Mahipalpur,
                 <br />
                 Adjacent to Shiv Murti, Block R,
                 <br />
