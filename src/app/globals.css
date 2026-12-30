@@ -5,6 +5,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Lugrasimo&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&display=swap');
 @import "tailwindcss";
 :root {
   --background: #ffffff;
@@ -68,6 +69,27 @@ body {
 
 .parisienne-regular {
   font-family: "Parisienne", cursive;
+}
+
+.cormorant-upright-light {
+  font-family: "Cormorant Upright", serif;
+}
+
+.cormorant-upright-regular {
+  font-family: "Cormorant Upright", serif;
+
+}
+
+.cormorant-upright-medium {
+  font-family: "Cormorant Upright", serif;
+}
+
+.cormorant-upright-semibold {
+  font-family: "Cormorant Upright", serif;
+}
+
+.cormorant-upright-bold {
+  font-family: "Cormorant Upright", serif;
 }
 
 

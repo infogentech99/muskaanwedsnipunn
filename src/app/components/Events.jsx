@@ -53,7 +53,7 @@ export default function Events() {
         {/* Ring Ceremony */}
         <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/bhajan_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
-            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-12 mt-8">
+            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-12 mt-14">
               <p className="  text-[40px] md:text-5xl lg:text-[50px] text-[#B35800] font-['Great_Vibes'] text-center ">
                 Ring Ceremony
               </p>
@@ -83,7 +83,7 @@ export default function Events() {
                 </div>
 
                 <p className="font-['Cormorant_Upright']  md:text-2xl tracking-[0.08em] text-[#8D6B2D] mt-2 text-[15px] md:text-[20px] lg:text-[25px]">
-                  TUESDAY, 7:00 PM
+                  TUESDAY, <span className="eb-garamond">7:00</span> PM
                 </p>
               </div>
 
@@ -160,7 +160,7 @@ export default function Events() {
                 </div>
 
                 <p className="font-['Cormorant_Upright']  md:text-2xl tracking-[0.08em] text-[#8D6B2D] mt-2 text-[15px] md:text-[20px] lg:text-[25px]">
-                  WEDNESDAY, 12:00 NOON
+                  WEDNESDAY, <span className="eb-garamond">12:00</span>  NOON
                 </p>
               </div>
 
@@ -237,7 +237,7 @@ export default function Events() {
                 </div>
 
                 <p className="font-['Cormorant_Upright']  md:text-2xl tracking-[0.08em] text-white mt-2 text-[15px] md:text-[20px] lg:text-[25px]">
-                  WEDNESDAY, 8:00 PM
+                  WEDNESDAY, <span className="eb-garamond">8:00</span> PM
                 </p>
               </div>
 
