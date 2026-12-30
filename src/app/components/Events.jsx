@@ -87,7 +87,7 @@ export default function Events() {
                 </p>
               </div>
 
-              <p className="text-[#8D6B2D] eb-garamond text-[15px] md:text-base lg:text-[25px] py-1">
+              <p className="text-[#8D6B2D] eb-garamond text-[18px] md:text-base lg:text-[25px] py-1">
                 Pool Side
               </p>
               {/* <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
@@ -164,7 +164,7 @@ export default function Events() {
                 </p>
               </div>
 
-              <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1">
+              <p className="text-[#8D6B2D] eb-garamond  text-[18px] md:text-base lg:text-[25px] py-1">
                 Pool Side
               </p>
               {/* <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
@@ -241,7 +241,7 @@ export default function Events() {
                 </p>
               </div>
 
-              <p className="text-white eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1">
+              <p className="text-white eb-garamond  text-[18px] md:text-base lg:text-[25px] py-1">
                 Utsav Hall
               </p>
               {/* <p className="text-[#FFE9C3] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
@@ -310,7 +310,7 @@ export default function Events() {
                 </p>
               </div>
 
-              <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1">
+              <p className="text-[#8D6B2D] eb-garamond  text-[18px] md:text-base lg:text-[25px] py-1">
                 Taron Ki Chaanv Mein
               </p>
               {/* <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
