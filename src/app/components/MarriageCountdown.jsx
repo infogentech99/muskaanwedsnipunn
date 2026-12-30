@@ -42,7 +42,7 @@ export default function MarriageCountdown() {
 
   return (
     <section className="">
-      <h2 className="text-[28px] md:text-5xl lg:text-[50px] text-center text-[#AF630E]  italic eb-garamond mt-10 mb-4">
+      <h2 className="text-[32px] md:text-5xl lg:text-[50px] text-center text-[#AF630E] font-['Great_Vibes'] mt-10 mb-4">
         Countdown
       </h2>
 

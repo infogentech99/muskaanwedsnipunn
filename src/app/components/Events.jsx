@@ -46,7 +46,7 @@ export default function Events() {
         <p className="text-[12px] md:text-2xl text-[#B35800] eb-garamond uppercase tracking-[4px] font-semibold text-center">
           The Celebrations Unfold
         </p>
-        <h2 className="text-[#B35800] eb-garamond text-center md:text-4xl text-[32px] lg:text-[60px] leading-tight mt-2">
+        <h2 className="text-[#B35800] font-['Great_Vibes'] text-center md:text-4xl text-[32px] lg:text-[60px] leading-tight mt-2 ">
           Sacred Ceremonies
         </h2>
 
@@ -54,12 +54,12 @@ export default function Events() {
         <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/bhajan_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-12 mt-8">
-              <p className="  text-[35px] md:text-5xl lg:text-[50px] text-[#B35800]  font-['Great_Vibes'] text-center ">
+              <p className="  text-[40px] md:text-5xl lg:text-[50px] text-[#B35800] font-['Great_Vibes'] text-center ">
                 Ring Ceremony
               </p>
 
               <div className="flex flex-col items-center justify-center mt-2">
-                <div className="flex items-center justify-center gap-3 md:gap-5">
+                <div className="flex items-center justify-center gap-3 md:gap-5 ">
                   <span className="eb-garamond text-2xl md:text-4xl tracking-[0.15em] text-[#8D6B2D] text-[15px] md:text-[30px] lg:text-[40px]">
                     FEB
                   </span>
@@ -82,12 +82,12 @@ export default function Events() {
                   </span>
                 </div>
 
-                <p className="eb-garamond md:text-2xl tracking-[0.08em] text-[#8D6B2D] mt-2 text-[15px] md:text-[20px] lg:text-[25px]">
+                <p className="font-['Cormorant_Upright']  md:text-2xl tracking-[0.08em] text-[#8D6B2D] mt-2 text-[15px] md:text-[20px] lg:text-[25px]">
                   TUESDAY, 7:00 PM
                 </p>
               </div>
 
-              <p className="text-[#8D6B2D] eb-garamond text-[18px] md:text-base lg:text-[25px] py-1">
+              <p className="text-[#8D6B2D] font-['Cormorant_Upright']  text-[18px] md:text-base lg:text-[25px] py-1">
                 Pool Side
               </p>
               {/* <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
@@ -131,7 +131,7 @@ export default function Events() {
             </Reveal>
 
             <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 md:mt-0 -mt-6 mb-14">
-              <p className="text-[35px] md:text-5xl lg:text-[50px] text-[#B35800] font-['Great_Vibes'] text-center">
+              <p className="text-[40px] md:text-5xl lg:text-[50px] text-[#B35800] font-['Great_Vibes'] text-center">
                 Haldi
               </p>
 
@@ -159,12 +159,12 @@ export default function Events() {
                   </span>
                 </div>
 
-                <p className="eb-garamond md:text-2xl tracking-[0.08em] text-[#8D6B2D] mt-2 text-[15px] md:text-[20px] lg:text-[25px]">
+                <p className="font-['Cormorant_Upright']  md:text-2xl tracking-[0.08em] text-[#8D6B2D] mt-2 text-[15px] md:text-[20px] lg:text-[25px]">
                   WEDNESDAY, 12:00 NOON
                 </p>
               </div>
 
-              <p className="text-[#8D6B2D] eb-garamond  text-[18px] md:text-base lg:text-[25px] py-1">
+              <p className="text-[#8D6B2D] font-['Cormorant_Upright']  text-[18px] md:text-base lg:text-[25px] py-1">
                 Pool Side
               </p>
               {/* <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
@@ -208,7 +208,7 @@ export default function Events() {
             </Reveal>
 
             <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 md:mt-0 -mt-6 mb-14">
-              <p className="text-[35px] md:text-5xl lg:text-[50px] text-[#FFE9C3] font-['Great_Vibes'] text-center">
+              <p className="text-[40px] md:text-5xl lg:text-[50px] text-[#FFE9C3] font-['Great_Vibes'] text-center">
                 Wedding
               </p>
 
@@ -236,12 +236,12 @@ export default function Events() {
                   </span>
                 </div>
 
-                <p className="eb-garamond md:text-2xl tracking-[0.08em] text-white mt-2 text-[15px] md:text-[20px] lg:text-[25px]">
+                <p className="font-['Cormorant_Upright']  md:text-2xl tracking-[0.08em] text-white mt-2 text-[15px] md:text-[20px] lg:text-[25px]">
                   WEDNESDAY, 8:00 PM
                 </p>
               </div>
 
-              <p className="text-white eb-garamond  text-[18px] md:text-base lg:text-[25px] py-1">
+              <p className="text-white font-['Cormorant_Upright']  text-[18px] md:text-base lg:text-[25px] py-1">
                 Utsav Hall
               </p>
               {/* <p className="text-[#FFE9C3] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
@@ -277,7 +277,7 @@ export default function Events() {
         <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/vidai_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 -mb-55 mt-10 ml-15">
-              <p className="  text-[35px] md:text-5xl lg:text-[50px] text-[#B35800] font-['Great_Vibes'] text-center">
+              <p className="  text-[40px] md:text-5xl lg:text-[50px] text-[#B35800] font-['Great_Vibes'] text-center">
                 Vidai
               </p>
 
@@ -310,10 +310,10 @@ export default function Events() {
                 </p> */}
               </div>
 
-              <p className="text-[#8D6B2D] eb-garamond  text-[18px] md:text-base lg:text-[25px] py-1">
+              <p className="text-[#8D6B2D] font-['Cormorant_Upright']   text-[18px] md:text-base lg:text-[25px] py-1">
                 Taron Ki Chaanv Mein
               </p>
-              {/* <p className="text-[#A26700] eb-garamond   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
+              {/* <p className="text-[#A26700] font-['Cormorant_Upright']   text-[16px] md:text-base lg:text-[25px] text-center font-semibold">
                 UDMAN HOTELS & RESORTS
               </p> */}
               {/* <p className="text-[#8D6B2D] eb-garamond  text-[15px] md:text-base lg:text-[25px] py-1 text-center">

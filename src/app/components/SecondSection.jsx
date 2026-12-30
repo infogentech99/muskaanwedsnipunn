@@ -14,7 +14,7 @@ export default function SecondSection() {
           <p className="text-[12px] md:text-2xl text-[#B35800] eb-garamond uppercase tracking-[4px] font-semibold text-center">
             GUEST INFORMATION
           </p>
-          <h2 className="text-[#B35800] eb-garamond text-center md:text-4xl text-[30px] lg:text-[60px] leading-tight mt-2">
+          <h2 className="text-[#B35800] font-['Parisienne'] text-center md:text-4xl text-[30px] lg:text-[60px] leading-tight mt-2">
             Your Guide to the Celebration
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-[900px] mx-auto mt-12">
@@ -29,7 +29,7 @@ export default function SecondSection() {
                 Weather
               </h3>
 
-              <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] jacques-francois-regular m-2 max-w-[280px]">
+              <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] font-['Cormorant_Upright'] m-2 max-w-[280px]">
                 Stay prepared for the weather during the wedding celebrations.
                 Check the expected temperature and conditions before travelling.
               </p>
@@ -46,7 +46,7 @@ export default function SecondSection() {
                 Location
               </h3>
 
-              <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] jacques-francois-regular m-0 max-w-[280px]">
+              <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] font-['Cormorant_Upright'] m-0 max-w-[280px]">
                 UDMAN HOTELS & RESORTS <br /> NH-8, Mahipalpur,
                 <br />
                 Adjacent to Shiv Murti, Block R,
@@ -67,7 +67,7 @@ export default function SecondSection() {
           </div>
         </section>
 
-        <h2 className="text-[#B35800]  eb-garamond text-center md:text-xl text-[16px] lg:text-[20px] leading-tight mt-25 px-4">
+        <h2 className="text-[#B35800]  font-['Cormorant_Upright'] text-center md:text-xl text-[16px] lg:text-[20px] leading-tight mt-25 px-4">
           Our families are excited that you are able to join us in celebrating
           what we hope will be one of the happiest days of our lives.
         </h2>
