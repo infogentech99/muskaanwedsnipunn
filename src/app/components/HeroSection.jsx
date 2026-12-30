@@ -47,7 +47,7 @@ export default function HeroSection() {
           <div className="w-[30%] h-[1px] bg-[#B35800] mx-auto my-4" />
 
           <p className="eb-garamond text-[#B35800] text-[26px] md:text-[28px] tracking-[0.14em] leading-none font-semibold">
-            Khurana Family
+            Sharma Family
           </p>
 
           <p className="eb-garamond text-[#B35800] text-[20px] md:text-[20px] uppercase tracking-[0.14em] leading-none font-semibold mt-6">
@@ -61,9 +61,14 @@ export default function HeroSection() {
           {/* <p className="parisienne-regular text-[#B35800] text-[42px] leading-none text-center">
             Nipunn khurana
           </p> */}
-          <img
+          {/* <img
             src="/assets/Nipunname.png"
             alt="Nipunn Khurana"
+            className="w-[240px] md:w-[300px] object-contain mx-auto"
+          /> */}
+          <img
+            src="/assets/muskaanname.png"
+            alt="Muskaan Sharma"
             className="w-[240px] md:w-[300px] object-contain mx-auto"
           />
 
@@ -72,9 +77,14 @@ export default function HeroSection() {
           {/* <p className="parisienne-regular text-[#B35800] text-[42px] leading-none text-center">
             Muskaan Sharma
           </p> */}
-          <img
+          {/* <img
             src="/assets/muskaanname.png"
             alt="Muskaan Sharma"
+            className="w-[240px] md:w-[300px] h-auto object-contain mx-auto"
+          /> */}
+          <img
+            src="/assets/Nipunname.png"
+            alt="Nipunn Khurana"
             className="w-[240px] md:w-[300px] h-auto object-contain mx-auto"
           />
         </div>
