@@ -54,7 +54,7 @@ export default function Events() {
         <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/bhajan_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-12 mt-8">
-              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#A26700]  font-['Great_Vibes'] text-center ">
+              <p className="  text-[35px] md:text-5xl lg:text-[50px] text-[#B35800]  font-['Great_Vibes'] text-center ">
                 Ring Ceremony
               </p>
 
@@ -131,7 +131,7 @@ export default function Events() {
             </Reveal>
 
             <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 md:mt-0 -mt-6 mb-14">
-              <p className="text-[30px] md:text-5xl lg:text-[50px] text-[#A26700] font-['Great_Vibes'] text-center">
+              <p className="text-[35px] md:text-5xl lg:text-[50px] text-[#B35800] font-['Great_Vibes'] text-center">
                 Haldi
               </p>
 
@@ -208,7 +208,7 @@ export default function Events() {
             </Reveal>
 
             <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 md:mt-0 -mt-6 mb-14">
-              <p className="text-[30px] md:text-5xl lg:text-[50px] text-[#FFE9C3] font-['Great_Vibes'] text-center">
+              <p className="text-[35px] md:text-5xl lg:text-[50px] text-[#FFE9C3] font-['Great_Vibes'] text-center">
                 Wedding
               </p>
 
@@ -277,7 +277,7 @@ export default function Events() {
         <div className="flex flex-col items-center justify-center">
           <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/vidai_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
             <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 -mb-55 mt-10 ml-15">
-              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#A26700] font-['Great_Vibes'] text-center">
+              <p className="  text-[35px] md:text-5xl lg:text-[50px] text-[#B35800] font-['Great_Vibes'] text-center">
                 Vidai
               </p>
 
