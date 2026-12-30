@@ -38,7 +38,7 @@ export default function HeroSection() {
           <img
             src="/assets/aum.png"
             alt="Wedding Logo"
-            className="mt-70 w-[50px] sm:w-[65px] md:w-[90px] lg:w-[150px]"
+            className="mt-60 w-[60px] sm:w-[65px] md:w-[90px] lg:w-[150px]"
           />
 
           <p className="eb-garamond text-[#B35800] text-[18px] md:text-[18px] leading-none">
